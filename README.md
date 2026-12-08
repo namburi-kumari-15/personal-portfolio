@@ -28,3 +28,27 @@ I am Kumari, a B.Tech Computer Science Engineering student specializing in AI & 
 
 ---
 © 2026 Kumari. All rights reserved.
+## Week 2 - Responsive Layout & JavaScript
+
+### Features Added
+- Responsive mobile-friendly layout.
+- Hamburger navigation menu for mobile screens.
+- Dynamic project cards using JavaScript arrays and objects.
+- Project filtering by category:
+  - All
+  - HTML/CSS
+  - JavaScript
+- Active filter button styling.
+- Responsive project cards.
+
+### Technologies Used
+- HTML5
+- CSS3
+- JavaScript
+
+### What I Learned
+- Responsive web design and media queries.
+- JavaScript DOM manipulation.
+- Event listeners and class toggling.
+- Arrays and objects.
+- Dynamically rendering HTML elements.

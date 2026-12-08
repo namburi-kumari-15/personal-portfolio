@@ -9,17 +9,26 @@
 <body>
   <header>
 
-    <nav>
+  
+<nav>
 
-        <h2>Kumari</h2>
+    <h2>Kumari</h2>
 
-        <ul>
-            <li><a href="#about">About</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
+    <button class="menu-toggle" id="menu-toggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="nav-links">
+        ☰
+    </button>
 
-    </nav>
+    <ul id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+</nav>
+
 
 </header>
 <main>
@@ -48,45 +57,29 @@
     <p>
         Here are some of the projects I have worked on.
     </p>
-    <div class="project-container">
-        <article>
-        <h3>HOSTELEASE</h3>
+    <!-- Project Filter Buttons -->
 
-        <p>
-            A smart hostel management system designed to simplify
-            hostel operations for students and administrators.
-        </p>
+<div class="filter-buttons">
 
-        <a href="#">View Project</a>
-    </article>
+    <button class="filter-btn active" data-filter="all">
+        All
+    </button>
 
+    <button class="filter-btn" data-filter="HTML/CSS">
+        HTML/CSS
+    </button>
 
-    <article>
-        <h3>Git Journey</h3>
+    <button class="filter-btn" data-filter="JavaScript">
+        JavaScript
+    </button>
 
-        <p>
-            A beginner project created while learning Git,
-            GitHub and version control.
-        </p>
+</div>
 
-        <a href="https://github.com/namburi-kumari-15/git-journey"
-           target="_blank">
-            View Project
-        </a>
-    </article>
+<!-- JavaScript will display project cards here -->
 
+<div class="project-container" id="project-container">
 
-    <article>
-        <h3>Personal Portfolio</h3>
-
-        <p>
-            A personal portfolio website created using
-            HTML and CSS.
-        </p>
-
-        <a href="#">View Project</a>
-    </article>
-    </div>
+</div>
 
 </section>
 
@@ -122,6 +115,6 @@
     </p>
 
 </footer>
-  
+<script src="script.js"></script>
 </body>
 </html>

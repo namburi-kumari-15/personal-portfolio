@@ -52,6 +52,18 @@ nav h2 {
     font-size: 26px;
 }
 
+/* HAMBURGER MENU BUTTON */
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+
 nav ul {
     list-style: none;
 
@@ -252,31 +264,143 @@ footer {
 }
 /* RESPONSIVE DESIGN */
 
+
+/* RESPONSIVE DESIGN */
+
 @media (max-width: 768px) {
 
+   
+    /* Mobile navigation */
+
     nav {
-        flex-direction: column;
-        gap: 15px;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .menu-toggle {
+        display: block;
     }
 
     nav ul {
-        gap: 15px;
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        gap: 12px;
+        padding: 10px 0;
     }
 
+    nav ul.open {
+        display: flex;
+    }
+
+    nav ul li {
+        text-align: center;
+    }
+
+
+    /* About section */
     #about {
         min-height: auto;
+        padding: 60px 20px;
     }
 
     #about h1 {
-        font-size: 36px;
+        font-size: clamp(28px, 7vw, 36px);
+    }
+
+    #about h2 {
+        font-size: 19px;
+    }
+
+    #about img {
+        width: 180px;
+        height: 180px;
+    }
+
+    #about p {
+        font-size: 16px;
+    }
+
+    /* Projects */
+    #projects {
+        padding: 60px 20px;
+    }
+
+    #projects h2 {
+        font-size: 30px;
     }
 
     .project-container {
         flex-direction: column;
+        gap: 20px;
+        width: 100%;
     }
 
     #projects article {
         width: 100%;
+        max-width: 100%;
     }
 
+    /* Contact */
+    #contact {
+        padding: 60px 20px;
+    }
+
+    #contact a {
+        margin: 6px;
+    }
+
+}
+
+/* PROJECT FILTER BUTTONS */
+
+.filter-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.filter-btn {
+    padding: 10px 22px;
+    border: 1px solid var(--primary-color);
+    border-radius: 25px;
+    background-color: white;
+    color: var(--primary-color);
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.filter-btn:hover {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.filter-btn.active {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+/* PROJECT TECHNOLOGY TAGS */
+
+.project-tags {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.project-tag {
+    background-color: #dbeafe;
+    color: #1e40af;
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 13px;
+    font-weight: bold;
 }
