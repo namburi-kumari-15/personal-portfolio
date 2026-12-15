@@ -52,3 +52,25 @@ I am Kumari, a B.Tech Computer Science Engineering student specializing in AI & 
 - Event listeners and class toggling.
 - Arrays and objects.
 - Dynamically rendering HTML elements.
+
+## Week 3 - Live GitHub Repositories & Dark Mode
+
+### Features Added
+
+- Integrated GitHub REST API to fetch public repositories dynamically.
+- Displayed repository names, descriptions, programming languages, and star counts.
+- Added links to visit repositories directly on GitHub.
+- Added loading messages and error handling.
+- Implemented dark mode and light mode toggle.
+- Used CSS variables to manage theme colors.
+- Saved theme preferences using localStorage.
+- Preserved the selected theme after refreshing the page.
+
+### Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- GitHub REST API
+- Browser localStorage
+- Git and GitHub
